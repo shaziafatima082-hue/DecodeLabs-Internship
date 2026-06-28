@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character Encoding aur Viewport - Mobile friendly ke liye zaroori -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO aur A11y ke liye Title aur Description -->
+    <title>DecodeLabs | Static Webpage Design</title>
+    <meta name="description" content="Project 1 Industrial Training Kit - Static Webpage Design by DecodeLabs.">
+
+    <!-- External CSS file link (Separation of Concerns - Law followed) -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- HEADER: Semantic tag. Logo + Navigation -->
+    <!-- ========================================== -->
+    <header class="header">
+        <div class="container header__inner">
+            <!-- Logo Container -->
+            <div class="logo">
+    <a href="#" class="logo__link">DecodeLabs</a>
+</div>
+
+            <!-- Navigation: The Vehicle (Image se match karta hai: Home, About, Services, Contact) -->
+            <!-- Rule: Main Nav < 5 items. Humne sirf 4 rakhe hain -->
+            <nav class="nav" aria-label="Main Navigation">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- MAIN: All core content goes here            -->
+    <!-- ========================================== -->
+    <main class="main">
+
+        <!-- ===== HERO SECTION ===== -->
+        <!-- Yahan par sirf EK <h1> use hua hai (Document Outline Hierarchy) -->
+        <section id="home" class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <h1 class="hero__title">Foundations of <span>Visual Architecture</span></h1>
+                    <p class="hero__subtitle">
+                        Building pixel-perfect static foundations. The frontend is the only part 
+                        of the system the user sees.
+                    </p>
+                    <a href="#services" class="button button--primary">Explore Our Work</a>
+                </div>
+                <!-- Image with explicit width/height to prevent CLS (Cumulative Layout Shift) -->
+                <div class="hero__image">
+    <img src="https://picsum.photos/seed/decode/600/400" alt="DecodeLabs abstract illustration" width="600" height="400" loading="lazy">
+</div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <!-- IA: Information Architecture - Structure before code -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">The Engineering Mindset</h2>
+                <div class="about__grid"> <!-- Using GRID for macro page layout -->
+                    <article class="about__card">
+                        <h3>IPO Model</h3>
+                        <p>Input (Assets) → Process (CSS Engineering) → Output (Pixel-Perfect View).</p>
+                    </article>
+                    <article class="about__card">
+                        <h3>Semantic Integrity</h3>
+                        <p>Semantic tags describe content explicitly to browsers and screen readers.</p>
+                    </article>
+                    <article class="about__card">
+                        <h3>DRY Principle</h3>
+                        <p>Don't Repeat Yourself. Modular styling via BEM methodology.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES SECTION ===== -->
+        <!-- Grid layout for cards -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Our <span>Services</span></h2>
+                <div class="services__grid">
+                    <!-- Service Card 1 -->
+                    <div class="card card--service">
+                        <div class="card__icon">📐</div>
+                        <h3 class="card__title">Information Architecture</h3>
+                        <p class="card__desc">Organizing content for findability. No 'catch-all' buckets.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="card card--service">
+                        <div class="card__icon">🎨</div>
+                        <h3 class="card__title">Visual Memory Design</h3>
+                        <p class="card__desc">Pixel-perfect static foundations with Grid &amp; Flexbox.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="card card--service">
+                        <div class="card__icon">♿</div>
+                        <h3 class="card__title">Accessibility (A11y)</h3>
+                        <p class="card__desc">Non-negotiable standards. Perceivable by assistive technologies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT / QUALITY GATE SECTION ===== -->
+        <section id="contact" class="contact">
+            <div class="container contact__inner">
+                <h2 class="section-title">The Quality <span>Gate</span></h2>
+                <p class="contact__text">Code does not ship until it passes W3C Validation &amp; Lighthouse Audit.</p>
+                <div class="contact__badges">
+                    <span class="badge">✅ Semantic HTML</span>
+                    <span class="badge">✅ DRY CSS (BEM)</span>
+                    <span class="badge">✅ Grid + Flexbox</span>
+                    <span class="badge">✅ Explicit Dimensions</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================== -->
+    <!-- FOOTER: Semantic tag                        -->
+    <!-- ========================================== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">
+                &copy; 2026 <strong>DecodeLabs</strong>. Built with semantic integrity.
+            </p>
+            <p class="footer__contact">
+                📞 +91 89330 06408 &nbsp;|&nbsp; ✉️ decodelabs.tech@gmail.com
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
